@@ -6,18 +6,18 @@
  "sector": "Flexible Investment",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 313.56,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9897936",
-  "estimate": 313.56,
+  "anchor": 317.51,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9900203",
+  "estimate": 317.51,
   "basis": 0.0,
-  "staleness_days": 1.0,
+  "staleness_days": 0.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 314.0,
+  "price": 315.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:CMPG.L"
  },
  "discount": {
-  "estimate": 0.001403,
-  "z": 1.1645,
+  "estimate": -0.007905,
+  "z": 0.6902,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -110,5 +110,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

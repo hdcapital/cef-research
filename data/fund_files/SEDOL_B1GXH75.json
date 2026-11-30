@@ -6,49 +6,59 @@
  "sector": "Asia Pacific Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 223.6,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9897922",
-  "estimate": 223.6,
+  "anchor": 7.2,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9900353",
+  "estimate": 7.2,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": true,
-  "quality_reason": ""
+  "quality_ok": false,
+  "quality_reason": "nav_jump_97%_vs_prior"
  },
  "price": {
-  "price": 235.5,
+  "price": 245.5,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:HFEL.L"
  },
  "discount": {
-  "estimate": 0.05322,
-  "z": 1.0459,
+  "estimate": 33.097222,
+  "z": 1021.6589,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": 0.019358,
   "sigma_36m": 0.032377,
-  "alert_eligible": true
+  "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0847,
-  "discount_only": -0.0077,
+  "central": 0.0875,
+  "discount_only": -0.0052,
   "g_used": 0.0932,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-11-30",
+   "class": "issuance",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Issue of Equity",
+   "url": "https://www.investegate.co.uk/announcement/rns/henderson-far-east-income-ltd---hfel/issue-of-equity/9900880",
+   "alerted_at": null,
+   "terms": null
+  },
   {
    "date": "2026-11-26",
    "class": "issuance",
@@ -340,5 +350,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

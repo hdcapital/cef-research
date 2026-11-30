@@ -6,7 +6,7 @@
  "sector": "Infrastructure",
  "liveness": {
   "status": "live",
-  "reason": "nav_94d_old",
+  "reason": "nav_96d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-08-26",
   "last_announcement": "2026-11-24"
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 142.60000610351562,
+  "price": 141.8000030517578,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:INPP.L"
  },
  "discount": {
-  "estimate": -0.070404,
-  "z": 1.1613,
+  "estimate": -0.075619,
+  "z": 1.0766,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0547,
-  "discount_only": -0.0003,
+  "central": 0.0552,
+  "discount_only": 0.0002,
   "g_used": 0.055,
   "g_source": "market_median"
  },
@@ -68,5 +68,5 @@
   "window_days": 365
  },
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

@@ -6,7 +6,7 @@
  "sector": "India / Indian Subcontinent",
  "liveness": {
   "status": "live",
-  "reason": "nav_15d_old",
+  "reason": "nav_17d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-13",
   "last_announcement": "2026-11-13"
@@ -15,7 +15,7 @@
   "anchor": 858.25,
   "anchor_date": "2026-11-13",
   "anchor_source": "own_nav_history:2026-11-13",
-  "estimate": 850.837157,
+  "estimate": 852.582409,
   "basis": 1.0,
   "staleness_days": 11.0,
   "staleness_limit_days": 45.0,
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 802.0,
+  "price": 820.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:ANII.L"
  },
  "discount": {
-  "estimate": -0.057399,
-  "z": 1.9592,
+  "estimate": -0.038216,
+  "z": 2.4107,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.0345,
-  "discount_only": -0.024,
+  "central": 0.0329,
+  "discount_only": -0.0255,
   "g_used": 0.0493,
   "g_source": "own_nav_history"
  },
@@ -113,5 +113,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

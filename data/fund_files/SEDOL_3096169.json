@@ -6,43 +6,43 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_4d_old",
+  "reason": "nav_6d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-24",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 5.67,
-  "anchor_date": "2026-11-24",
-  "anchor_source": "investegate:9893722",
-  "estimate": 5.67,
+  "anchor": 264.39,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9900105",
+  "estimate": 264.39,
   "basis": 0.0,
-  "staleness_days": 4.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": false,
-  "quality_reason": "nav_jump_98%_vs_prior"
+  "quality_ok": true,
+  "quality_reason": ""
  },
  "price": {
-  "price": 239.0,
+  "price": 250.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:BRIG.L"
  },
  "discount": {
-  "estimate": 41.151675,
-  "z": 2195.7458,
+  "estimate": -0.054427,
+  "z": 3.3551,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.117486,
   "sigma_36m": 0.018795,
-  "alert_eligible": false
+  "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.3654,
-  "discount_only": -0.5373,
+  "central": -0.3656,
+  "discount_only": -0.5376,
   "g_used": 0.0647,
   "g_source": "own_nav_history"
  },
@@ -76,5 +76,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

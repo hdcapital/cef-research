@@ -3,14 +3,14 @@
   "rows_with_nav": 789,
   "rows_without_nav": 327,
   "basis_counts": {
-    "3.0": 342,
+    "3.0": 341,
     "nan": 327,
-    "0.0": 233,
-    "1.0": 214
+    "0.0": 236,
+    "1.0": 212
   },
   "share_basis_le3_labelled": 1.0,
   "share_with_sigma": 1.0,
-  "alert_eligible": 161,
+  "alert_eligible": 164,
   "z_extremes": [
     {
       "security_id": "SEDOL:721163",
@@ -32,9 +32,9 @@
     },
     {
       "security_id": "SEDOL:BDHXP96",
-      "z_adj": -45.0549,
-      "discount_est": -0.735728,
-      "staleness_days": 2.0
+      "z_adj": -45.1877,
+      "discount_est": -0.73784,
+      "staleness_days": 1.0
     },
     {
       "security_id": "SEDOL:3115376",
@@ -44,15 +44,15 @@
     },
     {
       "security_id": "SEDOL:BRC8992",
-      "z_adj": -40.1757,
-      "discount_est": -0.990027,
-      "staleness_days": 6.0
+      "z_adj": -40.1794,
+      "discount_est": -0.990114,
+      "staleness_days": 0.0
     },
     {
       "security_id": "ASX:GCI",
-      "z_adj": -39.7152,
-      "discount_est": -0.923319,
-      "staleness_days": 2.0
+      "z_adj": -39.8752,
+      "discount_est": -0.927077,
+      "staleness_days": 1.0
     },
     {
       "security_id": "SEDOL:BNGFHX1",
@@ -62,23 +62,23 @@
     },
     {
       "security_id": "SEDOL:B1G3N11",
-      "z_adj": -36.9268,
-      "discount_est": -0.902725,
+      "z_adj": -36.9349,
+      "discount_est": -0.902901,
       "staleness_days": 3.0
     },
     {
       "security_id": "ASX:ALR",
-      "z_adj": -33.5693,
-      "discount_est": -0.980308,
+      "z_adj": -33.5403,
+      "discount_est": -0.97952,
       "staleness_days": 2283.0
     }
   ],
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "markets": {
     "au_identity_blocked": 0,
     "au": {
       "tier0_navs": 75,
-      "tier0_carried": 0,
+      "tier0_carried": 1,
       "factors_monthly": true,
       "factors_daily": true,
       "live_prices": 98
@@ -98,19 +98,19 @@
       "agreement_rate_pairs": 0.9711
     },
     "uk": {
-      "tier0_navs": 189,
+      "tier0_navs": 191,
       "nav_publishers_found": 351,
       "daily_weekly": 202
     }
   },
   "catalysts": {
-    "catalysts": 53,
-    "funds": 31,
+    "catalysts": 44,
+    "funds": 28,
     "by_class": {
-      "realisation": 22,
-      "substantial_holder": 13,
+      "realisation": 20,
+      "substantial_holder": 7,
       "tender_offer": 6,
-      "takeover_offer": 5,
+      "takeover_offer": 4,
       "discount_control": 2,
       "scheme_merger_rollover": 1,
       "strategic_review": 1,
@@ -120,39 +120,39 @@
     }
   },
   "events": {
-    "events_total": 1035,
-    "events_30d": 258,
-    "funds_30d": 96,
+    "events_total": 1048,
+    "events_30d": 235,
+    "funds_30d": 90,
     "by_direction_30d": {
-      "neutral": 204,
-      "positive": 53,
+      "neutral": 190,
+      "positive": 44,
       "negative": 1
     },
     "by_class_30d": {
-      "issuance": 138,
+      "issuance": 125,
       "holdings_notification": 61,
-      "realisation": 22,
-      "substantial_holder": 13,
+      "realisation": 20,
+      "substantial_holder": 7,
       "tender_offer": 6,
-      "portfolio_holding": 5,
-      "takeover_offer": 5,
+      "portfolio_holding": 4,
+      "takeover_offer": 4,
       "strategic_review": 2,
       "discount_control": 2,
       "scheme_merger_rollover": 1,
       "legal_sanctions": 1,
       "liquidation_wind_down": 1
     },
-    "unalerted": 891,
+    "unalerted": 904,
     "holdings_with_terms": 61,
     "tr1": {
-      "candidates": 0,
-      "fetched": 0,
+      "candidates": 6,
+      "fetched": 6,
       "parsed": 0,
       "failed": 0
     },
     "realisations": {
-      "candidates": 0,
-      "fetched": 0,
+      "candidates": 2,
+      "fetched": 2,
       "parsed": 0,
       "failed": 0
     },
@@ -173,20 +173,20 @@
   },
   "carried_forward_rows": 0,
   "nav_quarantine": {
-    "rows": 465,
+    "rows": 470,
     "by_reason": {
       "stale_panel_price_only": 218,
       "nav_not_positive": 180,
       "no_price": 39,
-      "nav_jump_N_vs_prior": 13,
-      "unit_suspect_scale": 9,
-      "nav_unit_mismatch_N_vs_prior": 4,
+      "nav_jump_N_vs_prior": 15,
+      "unit_suspect_scale": 8,
+      "nav_unit_mismatch_N_vs_prior": 8,
       "nav_jump_N_vs_own": 2
     }
   },
-  "snapshot": "s3_uploaded:nta_live/2026-11-28.parquet",
+  "snapshot": "s3_uploaded:nta_live/2026-11-30.parquet",
   "live_history": {
-    "rows": 90396,
-    "days": 81
+    "rows": 91512,
+    "days": 82
   }
 }

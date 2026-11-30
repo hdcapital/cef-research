@@ -6,18 +6,18 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 956.83,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9898020",
-  "estimate": 956.83,
+  "anchor": 961.01,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9900428",
+  "estimate": 961.01,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 890.0,
+  "price": 889.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:FGT.L"
  },
  "discount": {
-  "estimate": -0.069845,
-  "z": 0.0798,
+  "estimate": -0.074932,
+  "z": -0.3945,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0809,
-  "discount_only": 0.0005,
+  "central": 0.0816,
+  "discount_only": 0.0012,
   "g_used": 0.0501,
   "g_source": "panel_tr_cagr"
  },
@@ -62,5 +62,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

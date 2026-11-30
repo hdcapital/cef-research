@@ -6,18 +6,18 @@
  "sector": "Asia Pacific Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 410.06,
-  "anchor_date": "2026-11-25",
-  "anchor_source": "investegate:9895858",
-  "estimate": 410.06,
+  "anchor": 419.51,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9899998",
+  "estimate": 419.51,
   "basis": 0.0,
-  "staleness_days": 3.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,24 +25,24 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 395.5,
+  "price": 415.5,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:SOI.L"
  },
  "discount": {
-  "estimate": -0.035507,
-  "z": 0.7683,
-  "z_status": "within_error_band",
+  "estimate": -0.009559,
+  "z": 2.7663,
+  "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.045485,
   "sigma_36m": 0.012987,
-  "alert_eligible": false
+  "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1447,
-  "discount_only": -0.0049,
+  "central": 0.1478,
+  "discount_only": -0.0022,
   "g_used": 0.125,
   "g_source": "panel_tr_cagr"
  },
@@ -62,5 +62,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:22+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

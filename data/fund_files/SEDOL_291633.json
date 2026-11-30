@@ -6,16 +6,16 @@
  "sector": "Global Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 262.29,
+  "anchor": 268.83,
   "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9897878",
-  "estimate": 262.29,
+  "anchor_source": "investegate:9900320",
+  "estimate": 268.83,
   "basis": 0.0,
   "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 234.5,
+  "price": 237.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:EWI.L"
  },
  "discount": {
-  "estimate": -0.105951,
-  "z": -0.6996,
+  "estimate": -0.118402,
+  "z": -0.9446,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,14 +41,33 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.0642,
-  "discount_only": 0.0043,
+  "central": 0.0654,
+  "discount_only": 0.0056,
   "g_used": -0.0258,
   "g_source": "panel_tr_cagr"
  },
- "holder_churn": null,
+ "holder_churn": {
+  "filings": 3,
+  "sellers": 0,
+  "buyers": 0,
+  "largest_move": null,
+  "holder": null,
+  "direction": "churn"
+ },
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-11-30",
+   "class": "holdings_notification",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Holding(s) in Company",
+   "url": "https://www.investegate.co.uk/announcement/rns/edinburgh-worldwide-inv-trust--ewi/holding-s-in-company/9899781",
+   "alerted_at": null,
+   "terms": {
+    "unparsed": true
+   }
+  },
   {
    "date": "2026-11-27",
    "class": "holdings_notification",
@@ -86,5 +105,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

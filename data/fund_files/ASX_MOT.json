@@ -6,7 +6,7 @@
  "sector": "Fixed Income - Australian Dollar",
  "liveness": {
   "status": "live",
-  "reason": "nav_15d_old",
+  "reason": "nav_17d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-13",
   "last_announcement": "2026-11-16"
@@ -15,7 +15,7 @@
   "anchor": 1.9323999999999997,
   "anchor_date": "2026-09-30",
   "anchor_source": "aggregator_panel:2026-09",
-  "estimate": 1.960246,
+  "estimate": 1.970956,
   "basis": 1.0,
   "staleness_days": 43.0,
   "staleness_limit_days": 45.0,
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 1.2899999618530273,
+  "price": 1.284999966621399,
   "ccy": "AUD",
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "source": "yahoo:MOT.AX"
  },
  "discount": {
-  "estimate": -0.341919,
-  "z": -2.9442,
+  "estimate": -0.348032,
+  "z": -3.0115,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -49,5 +49,5 @@
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

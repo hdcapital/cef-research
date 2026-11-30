@@ -6,18 +6,18 @@
  "sector": "Japanese Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 192.24,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9897987",
-  "estimate": 192.24,
+  "anchor": 193.49,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9900471",
+  "estimate": 193.49,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,25 +25,25 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 184.0,
+  "price": 187.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:AJOT.L"
  },
  "discount": {
-  "estimate": -0.042863,
-  "z": -0.6737,
-  "z_status": "computed",
+  "estimate": -0.033542,
+  "z": -0.1847,
+  "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.03002,
   "sigma_36m": 0.019063,
-  "alert_eligible": true
+  "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0953,
-  "discount_only": 0.0016,
-  "g_used": 0.0691,
+  "central": 0.1102,
+  "discount_only": 0.0038,
+  "g_used": 0.0819,
   "g_source": "own_nav_history"
  },
  "holder_churn": null,
@@ -151,5 +151,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

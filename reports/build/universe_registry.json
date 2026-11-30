@@ -5,8 +5,8 @@
     "AU": 172,
     "UK": 944
   },
-  "live": 343,
-  "live_stale_nav": 57,
+  "live": 335,
+  "live_stale_nav": 65,
   "status_before_evidence": {
     "delisted": 739,
     "live": 373,
@@ -17,11 +17,11 @@
   "persisted_to": "data/universe/registry.parquet",
   "live_status_source": {
     "corroborated_delisting": 607,
-    "own_nav_announcement": 333,
+    "own_nav_announcement": 325,
     "own_delisting_notice": 103,
-    "own_periodic_report": 48,
+    "own_periodic_report": 55,
     "registry_deferral_no_own_filings": 10,
-    "own_nav_announcement_stale": 9,
+    "own_nav_announcement_stale": 10,
     "own_announcement_only": 5,
     "registry_last_seen": 1
   },
@@ -29,10 +29,10 @@
   "aggregator_said_live_evidence_says_not": 6,
   "by_liveness_reason": {
     "aggregator_delisted_and_own_filings_silent_alwaysd": 523,
-    "nav": 342,
+    "nav": 335,
     "own_delisting_notice": 103,
     "aggregator_delisted_and_own_filings_silent": 84,
-    "periodic_report": 48,
+    "periodic_report": 55,
     "no_own_filings_held_deferring_to_registry": 10,
     "filings_but_no_nav_or_report": 5,
     "registry_listed": 1
@@ -40,13 +40,13 @@
   "delisted": 103,
   "priced_by_source": 639,
   "announcements_only": 477,
-  "live_announcements_only": 84,
+  "live_announcements_only": 79,
   "offshore": 195,
   "vct": 228,
   "live_by_domicile": {
-    "GB": 192,
+    "GB": 185,
     "null": 96,
-    "GG": 30,
+    "GG": 29,
     "JE": 12,
     "BM": 10,
     "KY": 2,
@@ -225,6 +225,15 @@
       "months_listed": 64
     },
     {
+      "security_id": "SEDOL:BK1WV90",
+      "name": "EJF Investments",
+      "sector": "Debt - Structured Finance",
+      "domicile": "JE",
+      "isin": "JE00BRZSNL95",
+      "first_seen": "2020-06",
+      "months_listed": 75
+    },
+    {
       "security_id": "SEDOL:BDG12N4",
       "name": "EJF Investments",
       "sector": "Debt - Structured Finance",
@@ -241,15 +250,6 @@
       "isin": "JE00BF0D1M25",
       "first_seen": "2017-04",
       "months_listed": 113
-    },
-    {
-      "security_id": "SEDOL:BK1WV90",
-      "name": "EJF Investments",
-      "sector": "Debt - Structured Finance",
-      "domicile": "JE",
-      "isin": "JE00BRZSNL95",
-      "first_seen": "2020-06",
-      "months_listed": 75
     },
     {
       "security_id": "SEDOL:BF00L34",
@@ -396,15 +396,6 @@
       "months_listed": 8
     },
     {
-      "security_id": "SEDOL:BD0FRW6",
-      "name": "NB Private Equity Partners",
-      "sector": "Private Equity",
-      "domicile": "GG",
-      "isin": "GG00BD0FRW63",
-      "first_seen": "2016-09",
-      "months_listed": 72
-    },
-    {
       "security_id": "SEDOL:BD96PR1",
       "name": "NB Private Equity Partners",
       "sector": "Private Equity",
@@ -412,6 +403,15 @@
       "isin": "GG00BD96PR19",
       "first_seen": "2018-05",
       "months_listed": 77
+    },
+    {
+      "security_id": "SEDOL:BD0FRW6",
+      "name": "NB Private Equity Partners",
+      "sector": "Private Equity",
+      "domicile": "GG",
+      "isin": "GG00BD0FRW63",
+      "first_seen": "2016-09",
+      "months_listed": 72
     },
     {
       "security_id": "SEDOL:B1ZBD49",
@@ -430,33 +430,6 @@
       "isin": "GG00BJ0JVY01",
       "first_seen": "2014-04",
       "months_listed": 149
-    },
-    {
-      "security_id": "SEDOL:535643",
-      "name": "Northern 2 VCT",
-      "sector": "VCT",
-      "domicile": "GB",
-      "isin": "GB0005356430",
-      "first_seen": "2007-01",
-      "months_listed": 236
-    },
-    {
-      "security_id": "SEDOL:3115202",
-      "name": "Northern 3 VCT",
-      "sector": "VCT",
-      "domicile": "GB",
-      "isin": "GB0031152027",
-      "first_seen": "2007-01",
-      "months_listed": 236
-    },
-    {
-      "security_id": "SEDOL:645070",
-      "name": "Northern Venture Trust",
-      "sector": "VCT",
-      "domicile": "GB",
-      "isin": "GB0006450703",
-      "first_seen": "2007-01",
-      "months_listed": 236
     },
     {
       "security_id": "SEDOL:BJM0293",
@@ -574,15 +547,6 @@
       "isin": "GB00B0HW5366",
       "first_seen": "2010-05",
       "months_listed": 196
-    },
-    {
-      "security_id": "SEDOL:BBHX2H9",
-      "name": "Renewables Infrastructure Group",
-      "sector": "Renewable Energy Infrastructure",
-      "domicile": "GG",
-      "isin": "GG00BBHX2H91",
-      "first_seen": "2013-09",
-      "months_listed": 156
     },
     {
       "security_id": "NAME:rights and issues|preference",
@@ -711,15 +675,6 @@
       "months_listed": 155
     },
     {
-      "security_id": "SEDOL:BDTYGZ0",
-      "name": "Triple Point Venture VCT Venture shares",
-      "sector": "VCT",
-      "domicile": "GB",
-      "isin": "GB00BDTYGZ09",
-      "first_seen": "2019-09",
-      "months_listed": 81
-    },
-    {
       "security_id": "SEDOL:BG49KP9",
       "name": "Tritax Big Box REIT",
       "sector": "Property - UK Logistics",
@@ -811,9 +766,9 @@
     }
   ],
   "live_announcements_only_by_sector": {
-    "VCT": 20,
+    "VCT": 16,
     "Private Equity": 7,
-    "Renewable Energy Infrastructure": 7,
+    "Renewable Energy Infrastructure": 6,
     "Debt - Structured Finance": 5,
     "UK Smaller Companies": 5,
     "Flexible Investment": 4,

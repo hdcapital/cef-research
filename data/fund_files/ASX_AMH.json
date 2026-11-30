@@ -6,18 +6,18 @@
  "sector": "Equity - Australia",
  "liveness": {
   "status": "live",
-  "reason": "nav_13d_old",
+  "reason": "nav_15d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-15",
   "last_announcement": "2026-11-15"
  },
  "nav": {
-  "anchor": 1.06,
-  "anchor_date": "2026-11-20",
-  "anchor_source": "own_nav_history:2026-11-20",
-  "estimate": 1.094555,
+  "anchor": 1.08,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "own_nav_history:2026-11-27",
+  "estimate": 1.087525,
   "basis": 1.0,
-  "staleness_days": 6.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "AUD",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 0.9049999713897705,
+  "price": 0.9200000166893005,
   "ccy": "AUD",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:AMH.AX"
  },
  "discount": {
-  "estimate": -0.17318,
-  "z": -1.6595,
+  "estimate": -0.154042,
+  "z": -1.0358,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,7 +41,7 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1598,
+  "central": 0.1599,
   "discount_only": 0.0168,
   "g_used": 0.1084,
   "g_source": "panel_tr_cagr"
@@ -49,5 +49,5 @@
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:32+00:00"
 }

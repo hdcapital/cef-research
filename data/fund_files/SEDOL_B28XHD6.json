@@ -6,7 +6,7 @@
  "sector": "Private Equity",
  "liveness": {
   "status": "live",
-  "reason": "nav_28d_old",
+  "reason": "nav_30d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-10-31",
   "last_announcement": "2026-11-26"
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 3390.0,
+  "price": 3415.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:HVPE.L"
  },
  "discount": {
-  "estimate": -0.245493,
-  "z": 1.4319,
+  "estimate": -0.239929,
+  "z": 1.5147,
   "z_status": "computed",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,14 +41,33 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.0093,
-  "discount_only": -0.0429,
+  "central": -0.0075,
+  "discount_only": -0.0412,
   "g_used": 0.0351,
   "g_source": "own_nav_history"
  },
- "holder_churn": null,
+ "holder_churn": {
+  "filings": 3,
+  "sellers": 0,
+  "buyers": 0,
+  "largest_move": null,
+  "holder": null,
+  "direction": "churn"
+ },
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-11-30",
+   "class": "holdings_notification",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Holding(s) in Company",
+   "url": "https://www.investegate.co.uk/announcement/rns/harbourvest-global-private-equity-limited-a-shs--hvpe/holding-s-in-company/9900098",
+   "alerted_at": null,
+   "terms": {
+    "unparsed": true
+   }
+  },
   {
    "date": "2026-11-25",
    "class": "holdings_notification",
@@ -147,5 +166,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

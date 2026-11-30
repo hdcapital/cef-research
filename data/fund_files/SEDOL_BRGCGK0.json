@@ -6,7 +6,7 @@
  "sector": "UK Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_30d_old",
+  "reason": "nav_32d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-10-29",
   "last_announcement": "2026-11-27"
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 252.0,
+  "price": 253.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:RMMC.L"
  },
  "discount": {
-  "estimate": -0.150543,
-  "z": 0.0266,
+  "estimate": -0.147172,
+  "z": 0.1584,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": -0.0003,
-  "discount_only": -0.0025,
+  "central": 0.0005,
+  "discount_only": -0.0017,
   "g_used": 0.0022,
   "g_source": "own_nav_history"
  },
@@ -88,5 +88,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:22+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

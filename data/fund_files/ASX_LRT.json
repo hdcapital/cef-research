@@ -6,7 +6,7 @@
  "sector": "Equity - Global",
  "liveness": {
   "status": "live",
-  "reason": "nav_19d_old",
+  "reason": "nav_21d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-09",
   "last_announcement": "2026-11-09"
@@ -15,7 +15,7 @@
   "anchor": 1.8263,
   "anchor_date": "2026-11-20",
   "anchor_source": "own_nav_history:2026-11-20",
-  "estimate": 1.899764,
+  "estimate": 1.91155,
   "basis": 1.0,
   "staleness_days": 6.0,
   "staleness_limit_days": 45.0,
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 1.600000023841858,
+  "price": 1.649999976158142,
   "ccy": "AUD",
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "source": "yahoo:LRT.AX"
  },
  "discount": {
-  "estimate": -0.15779,
-  "z": 0.1201,
+  "estimate": -0.136826,
+  "z": 0.3752,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -49,5 +49,5 @@
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

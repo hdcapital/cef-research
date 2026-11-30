@@ -6,7 +6,7 @@
  "sector": "Fixed Income - Global Dollar",
  "liveness": {
   "status": "live",
-  "reason": "nav_13d_old",
+  "reason": "nav_15d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-15",
   "last_announcement": "2026-11-15"
@@ -15,7 +15,7 @@
   "anchor": 2.28,
   "anchor_date": "2026-11-26",
   "anchor_source": "own_nav_history:2026-11-26",
-  "estimate": 2.280916,
+  "estimate": 2.293632,
   "basis": 1.0,
   "staleness_days": 2.0,
   "staleness_limit_days": 90.0,
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 2.009999990463257,
+  "price": 2.049999952316284,
   "ccy": "AUD",
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "source": "yahoo:KKC.AX"
  },
  "discount": {
-  "estimate": -0.118775,
-  "z": -1.6022,
+  "estimate": -0.106221,
+  "z": -1.1776,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.2,
-  "discount_only": 0.0064,
+  "central": 0.1989,
+  "discount_only": 0.0054,
   "g_used": 0.1166,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

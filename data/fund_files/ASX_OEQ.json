@@ -6,7 +6,7 @@
  "sector": "Equity - Australia",
  "liveness": {
   "status": "live",
-  "reason": "nav_18d_old",
+  "reason": "nav_20d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-10",
   "last_announcement": "2026-11-10"
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 0.07100000232458115,
+  "price": 0.07599999755620956,
   "ccy": "AUD",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:OEQ.AX"
  },
  "discount": {
-  "estimate": -0.830468,
-  "z": -1.2415,
+  "estimate": -0.818529,
+  "z": -1.1973,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -63,5 +63,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

@@ -6,43 +6,43 @@
  "sector": "Asia Pacific",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 774.09,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9897765",
-  "estimate": 774.09,
+  "anchor": 17.39,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9899999",
+  "estimate": 17.39,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": true,
-  "quality_reason": ""
+  "quality_ok": false,
+  "quality_reason": "nav_unit_mismatch_0x_vs_prior"
  },
  "price": {
-  "price": 702.0,
+  "price": 743.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:SDP.L"
  },
  "discount": {
-  "estimate": -0.093129,
-  "z": 1.2798,
+  "estimate": 41.725704,
+  "z": 2805.6625,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.112213,
   "sigma_36m": 0.014912,
-  "alert_eligible": true
+  "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0883,
-  "discount_only": -0.0069,
+  "central": 0.0915,
+  "discount_only": -0.0038,
   "g_used": 0.0766,
   "g_source": "panel_tr_cagr"
  },
@@ -74,5 +74,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:22+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

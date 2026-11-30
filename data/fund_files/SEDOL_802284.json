@@ -6,34 +6,34 @@
  "sector": "Japan",
  "liveness": {
   "status": "live",
-  "reason": "nav_2d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-26",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 385.39,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9897770",
-  "estimate": 385.39,
+  "anchor": 3.59,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9899987",
+  "estimate": 3.59,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": true,
-  "quality_reason": ""
+  "quality_ok": false,
+  "quality_reason": "nav_unit_mismatch_0x_vs_prior"
  },
  "price": {
-  "price": 352.0,
+  "price": 368.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:SJG.L"
  },
  "discount": {
-  "estimate": -0.08664,
-  "z": 0.2306,
-  "z_status": "within_error_band",
+  "estimate": 101.506964,
+  "z": 2486.3581,
+  "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.096063,
@@ -41,19 +41,12 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.114,
-  "discount_only": -0.0098,
+  "central": 0.1189,
+  "discount_only": -0.0054,
   "g_used": 0.1058,
   "g_source": "panel_tr_cagr"
  },
- "holder_churn": {
-  "filings": 4,
-  "sellers": 0,
-  "buyers": 0,
-  "largest_move": null,
-  "holder": null,
-  "direction": "churn"
- },
+ "holder_churn": null,
  "realisations": null,
  "events_90d": [
   {
@@ -117,5 +110,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:22+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

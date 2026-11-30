@@ -6,18 +6,18 @@
  "sector": "Equity - Australia",
  "liveness": {
   "status": "live",
-  "reason": "nav_13d_old",
+  "reason": "nav_15d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-15",
   "last_announcement": "2026-11-15"
  },
  "nav": {
-  "anchor": 2.01,
-  "anchor_date": "2026-11-20",
-  "anchor_source": "own_nav_history:2026-11-20",
-  "estimate": 2.074035,
+  "anchor": 2.03,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "own_nav_history:2026-11-27",
+  "estimate": 2.044184,
   "basis": 1.0,
-  "staleness_days": 6.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "AUD",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 1.7649999856948853,
+  "price": 1.784999966621399,
   "ccy": "AUD",
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "source": "yahoo:BKI.AX"
  },
  "discount": {
-  "estimate": -0.149002,
-  "z": -1.714,
+  "estimate": -0.126791,
+  "z": -1.093,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -49,5 +49,5 @@
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:32+00:00"
 }

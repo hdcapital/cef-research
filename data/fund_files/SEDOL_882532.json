@@ -6,18 +6,18 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_3d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 419.4,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9898022",
-  "estimate": 419.4,
+  "anchor": 421.07,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9900433",
+  "estimate": 421.07,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 434.0,
+  "price": 433.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:TMPL.L"
  },
  "discount": {
-  "estimate": 0.034812,
-  "z": 1.8482,
+  "estimate": 0.028333,
+  "z": 1.6725,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1342,
-  "discount_only": -0.0183,
+  "central": 0.1352,
+  "discount_only": -0.0174,
   "g_used": 0.1298,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:22+00:00"
+ "updated_at": "2026-11-30T22:01:35+00:00"
 }

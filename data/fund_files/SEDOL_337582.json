@@ -6,18 +6,18 @@
  "sector": "Europe",
  "liveness": {
   "status": "live",
-  "reason": "nav_2d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-26",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 425.83,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9896567",
-  "estimate": 425.83,
+  "anchor": 430.65,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "investegate:9898552",
+  "estimate": 430.65,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 404.0,
+  "price": 411.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:FEV.L"
  },
  "discount": {
-  "estimate": -0.051265,
-  "z": -0.0188,
+  "estimate": -0.045629,
+  "z": 0.2279,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0616,
-  "discount_only": -0.0028,
+  "central": 0.0637,
+  "discount_only": -0.0008,
   "g_used": 0.0646,
   "g_source": "panel_tr_cagr"
  },
@@ -74,5 +74,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

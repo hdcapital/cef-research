@@ -6,7 +6,7 @@
  "sector": "Renewable Energy Infrastructure",
  "liveness": {
   "status": "live_stale_nav",
-  "reason": "periodic_report_348d_old_no_recent_nav",
+  "reason": "periodic_report_350d_old_no_recent_nav",
   "source": "own_periodic_report",
   "last_nav": "2026-06-30",
   "last_announcement": "2026-11-26"
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 47.900001525878906,
+  "price": 49.150001525878906,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:GSF.L"
  },
  "discount": {
-  "estimate": -0.334167,
-  "z": 1.1712,
+  "estimate": -0.316792,
+  "z": 1.4201,
   "z_status": "computed",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.0455,
-  "discount_only": -0.009,
+  "central": 0.0503,
+  "discount_only": -0.0045,
   "g_used": 0.055,
   "g_source": "market_median"
  },
  "holder_churn": {
-  "filings": 4,
+  "filings": 3,
   "sellers": 0,
   "buyers": 0,
   "largest_move": null,
@@ -196,5 +196,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:34+00:00"
 }

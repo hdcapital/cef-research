@@ -6,7 +6,7 @@
  "sector": "Private Equity",
  "liveness": {
   "status": "live",
-  "reason": "nav_92d_old",
+  "reason": "nav_94d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-08-28",
   "last_announcement": "2026-11-27"
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 466.5,
+  "price": 460.0,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:CTPE.L"
  },
  "discount": {
-  "estimate": -0.328429,
-  "z": -0.5186,
+  "estimate": -0.337786,
+  "z": -0.7288,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0486,
-  "discount_only": 0.0027,
+  "central": 0.0484,
+  "discount_only": 0.0025,
   "g_used": 0.0458,
   "g_source": "sector_median"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-28T03:54:21+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }

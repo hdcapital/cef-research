@@ -1,14 +1,14 @@
 {
  "lookback_days": 45,
  "codes_requested": 172,
- "index_rows_in_window": 1110,
- "candidates": 429,
- "codes_with_a_candidate": 93,
- "attempted": 107,
- "parsed": 75,
- "parse_failed": 29,
+ "index_rows_in_window": 988,
+ "candidates": 386,
+ "codes_with_a_candidate": 92,
+ "attempted": 100,
+ "parsed": 74,
+ "parse_failed": 23,
  "ambiguous_unit": 0,
- "codes_parsed": 75,
+ "codes_parsed": 74,
  "budget_reached": false,
  "deadline_reached": false,
  "by_code": {
@@ -104,7 +104,6 @@
   "HCF": "parsed",
   "WLE": "no_nta_parsed",
   "DN1": "parsed",
-  "ECL": "parsed",
   "8EC": "no_candidate_in_window",
   "ABW": "no_candidate_in_window",
   "AEG": "no_candidate_in_window",
@@ -137,6 +136,7 @@
   "DUI": "no_candidate_in_window",
   "EAF": "no_candidate_in_window",
   "EAI": "no_candidate_in_window",
+  "ECL": "no_candidate_in_window",
   "EFF": "no_candidate_in_window",
   "EGD": "no_candidate_in_window",
   "EGF": "no_candidate_in_window",
@@ -336,9 +336,9 @@
   }
  ],
  "by_outcome": {
-  "no_candidate_in_window": 79,
+  "no_candidate_in_window": 80,
   "no_nta_parsed": 17,
   "no_text_layer": 1,
-  "parsed": 75
+  "parsed": 74
  }
 }

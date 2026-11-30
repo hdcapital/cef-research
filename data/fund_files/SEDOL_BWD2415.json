@@ -6,7 +6,7 @@
  "sector": "Property - UK Commercial",
  "liveness": {
   "status": "live_stale_nav",
-  "reason": "periodic_report_155d_old_no_recent_nav",
+  "reason": "periodic_report_157d_old_no_recent_nav",
   "source": "own_periodic_report",
   "last_nav": "2026-06-26",
   "last_announcement": "2026-11-09"
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 100.80000305175781,
+  "price": 100.5999984741211,
   "ccy": "GBp",
-  "date": "2026-11-26",
+  "date": "2026-11-30",
   "source": "yahoo:AEWU.L"
  },
  "discount": {
-  "estimate": -0.075992,
-  "z": -0.4028,
+  "estimate": -0.077826,
+  "z": -0.4238,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.1303,
-  "discount_only": 0.009,
+  "central": 0.1307,
+  "discount_only": 0.0094,
   "g_used": 0.055,
   "g_source": "market_median"
  },
@@ -63,5 +63,5 @@
    }
   }
  ],
- "updated_at": "2026-11-28T03:54:20+00:00"
+ "updated_at": "2026-11-30T22:01:33+00:00"
 }
