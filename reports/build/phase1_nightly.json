@@ -10,7 +10,7 @@
   },
   "share_basis_le3_labelled": 1.0,
   "share_with_sigma": 1.0,
-  "alert_eligible": 164,
+  "alert_eligible": 166,
   "z_extremes": [
     {
       "security_id": "SEDOL:721163",
@@ -37,21 +37,21 @@
       "staleness_days": 2.0
     },
     {
+      "security_id": "SEDOL:BRC8992",
+      "z_adj": -42.0684,
+      "discount_est": -0.990114,
+      "staleness_days": 1.0
+    },
+    {
       "security_id": "SEDOL:3115376",
       "z_adj": -41.498,
       "discount_est": -0.732486,
       "staleness_days": 131.0
     },
     {
-      "security_id": "SEDOL:BRC8992",
-      "z_adj": -40.1794,
-      "discount_est": -0.990114,
-      "staleness_days": 1.0
-    },
-    {
       "security_id": "ASX:GCI",
-      "z_adj": -39.8807,
-      "discount_est": -0.927205,
+      "z_adj": -39.881,
+      "discount_est": -0.927213,
       "staleness_days": 2.0
     },
     {
@@ -62,15 +62,15 @@
     },
     {
       "security_id": "SEDOL:B1G3N11",
-      "z_adj": -36.9361,
-      "discount_est": -0.902929,
-      "staleness_days": 4.0
+      "z_adj": -36.8115,
+      "discount_est": -0.90022,
+      "staleness_days": 2.0
     },
     {
-      "security_id": "ASX:ALR",
-      "z_adj": -33.4239,
-      "discount_est": -0.976369,
-      "staleness_days": 2284.0
+      "security_id": "SEDOL:BKF2JH0",
+      "z_adj": -36.5462,
+      "discount_est": -0.990498,
+      "staleness_days": 110.0
     }
   ],
   "date": "2026-12-01",
@@ -86,8 +86,8 @@
     "uk_identity_blocked": 337,
     "uk_nav_targets": 306,
     "uk_registry_only_targets": 111,
-    "uk_tier0_carried": 1,
-    "uk_aux_z_history_funds": 254,
+    "uk_tier0_carried": 2,
+    "uk_aux_z_history_funds": 255,
     "uk_fx_pairs": [
       "CAD",
       "EUR",
@@ -139,9 +139,9 @@
       "portfolio_holding": 4,
       "strategic_review": 2,
       "discount_control": 2,
-      "legal_sanctions": 1,
+      "suspension": 1,
       "scheme_merger_rollover": 1,
-      "liquidation_wind_down": 1
+      "legal_sanctions": 1
     },
     "unalerted": 905,
     "holdings_with_terms": 61,
@@ -179,13 +179,13 @@
       "stale_panel_price_only": 218,
       "nav_not_positive": 180,
       "no_price": 39,
-      "nav_jump_N_vs_prior": 15,
-      "unit_suspect_scale": 8,
-      "nav_unit_mismatch_N_vs_prior": 8,
-      "nav_jump_N_vs_own": 2
+      "nav_jump_N_vs_prior": 14,
+      "unit_suspect_scale": 10,
+      "nav_unit_mismatch_N_vs_prior": 6,
+      "nav_jump_N_vs_own": 3
     }
   },
-  "snapshot": "s3_uploaded:nta_live/2026-12-01.parquet",
+  "snapshot": "s3_exists_not_overwritten:nta_live/2026-12-01.parquet",
   "live_history": {
     "rows": 92628,
     "days": 83
