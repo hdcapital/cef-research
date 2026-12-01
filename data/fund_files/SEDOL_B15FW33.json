@@ -6,33 +6,33 @@
  "sector": "Commodities & Natural Resources",
  "liveness": {
   "status": "live",
-  "reason": "nav_5d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-26",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 39.0,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900790",
-  "estimate": 39.0,
+  "anchor": 40.51,
+  "anchor_date": "2026-12-01",
+  "anchor_source": "investegate:9903374",
+  "estimate": 40.51,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 0.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
   "quality_ok": false,
-  "quality_reason": "nav_jump_46%_vs_prior"
+  "quality_reason": "nav_jump_44%_vs_prior"
  },
  "price": {
-  "price": 40.528900146484375,
+  "price": 40.25,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:GCL.L"
  },
  "discount": {
-  "estimate": 0.039203,
-  "z": 2.8235,
+  "estimate": -0.006418,
+  "z": 2.1958,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.1134,
-  "discount_only": -0.0319,
+  "central": 0.1093,
+  "discount_only": -0.0354,
   "g_used": 0.15,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

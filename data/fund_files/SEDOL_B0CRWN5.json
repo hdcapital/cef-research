@@ -6,9 +6,9 @@
  "sector": "Asia Pacific Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 421.0,
+  "price": 421.5,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:SOI.L"
  },
  "discount": {
-  "estimate": 0.003552,
-  "z": 3.7758,
+  "estimate": 0.004744,
+  "z": 3.8676,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1419,
-  "discount_only": -0.0074,
+  "central": 0.139,
+  "discount_only": -0.0101,
   "g_used": 0.125,
   "g_source": "panel_tr_cagr"
  },
@@ -62,5 +62,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:22+00:00"
+ "updated_at": "2026-12-01T21:57:05+00:00"
 }

@@ -6,9 +6,9 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 187.1999969482422,
+  "price": 187.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:LWI.L"
  },
  "discount": {
-  "estimate": -0.0555,
-  "z": 2.0094,
+  "estimate": -0.056509,
+  "z": 1.9665,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1261,
-  "discount_only": -0.0067,
+  "central": 0.1242,
+  "discount_only": -0.0086,
   "g_used": 0.0989,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

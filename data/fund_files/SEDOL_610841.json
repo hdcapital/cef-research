@@ -6,48 +6,48 @@
  "sector": "UK All Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 33.11,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900001",
-  "estimate": 33.11,
+  "anchor": 797.94,
+  "anchor_date": "2026-12-01",
+  "anchor_source": "investegate:9902650",
+  "estimate": 797.94,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 0.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": false,
-  "quality_reason": "nav_jump_96%_vs_prior"
+  "quality_ok": true,
+  "quality_reason": ""
  },
  "price": {
-  "price": 760.0,
+  "price": 742.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:SCP.L"
  },
  "discount": {
-  "estimate": 21.95379,
-  "z": 667.2479,
+  "estimate": -0.070106,
+  "z": 0.4818,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.08602,
   "sigma_36m": 0.033031,
-  "alert_eligible": false
+  "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.2995,
-  "discount_only": -0.4775,
+  "central": -0.2997,
+  "discount_only": -0.478,
   "g_used": 0.0145,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:22+00:00"
+ "updated_at": "2026-12-01T21:57:05+00:00"
 }

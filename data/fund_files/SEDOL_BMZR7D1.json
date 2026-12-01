@@ -6,16 +6,16 @@
  "sector": "Global Emerging Markets",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_1d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-30",
   "last_announcement": "2026-11-30"
  },
  "nav": {
-  "anchor": 163.25,
+  "anchor": 169.6,
   "anchor_date": "2026-11-30",
-  "anchor_source": "investegate:9900587",
-  "estimate": 163.25,
+  "anchor_source": "investegate:9903062",
+  "estimate": 169.6,
   "basis": 0.0,
   "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
@@ -31,18 +31,18 @@
   "source": "yahoo:AWEM.L"
  },
  "discount": {
-  "estimate": 0.004594,
-  "z": 0.3809,
-  "z_status": "within_error_band",
+  "estimate": -0.033019,
+  "z": -1.6058,
+  "z_status": "computed",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
-  "mu_36m": -0.002802,
-  "sigma_36m": 0.019419,
-  "alert_eligible": false
+  "mu_36m": -0.002478,
+  "sigma_36m": 0.01902,
+  "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1232,
-  "discount_only": 0.003,
+  "central": 0.119,
+  "discount_only": -0.0007,
   "g_used": 0.1198,
   "g_source": "own_nav_history"
  },
@@ -93,5 +93,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

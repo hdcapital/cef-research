@@ -6,9 +6,9 @@
  "sector": "Europe",
  "liveness": {
   "status": "live",
-  "reason": "nav_5d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-26",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 412.95001220703125,
+  "price": 413.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:FEV.L"
  },
  "discount": {
-  "estimate": -0.044871,
-  "z": 0.261,
+  "estimate": -0.044755,
+  "z": 0.2661,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0625,
-  "discount_only": -0.002,
+  "central": 0.0623,
+  "discount_only": -0.0022,
   "g_used": 0.0646,
   "g_source": "panel_tr_cagr"
  },
@@ -74,5 +74,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

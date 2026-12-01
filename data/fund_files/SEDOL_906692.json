@@ -6,18 +6,18 @@
  "sector": "European Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 238.4,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900358",
-  "estimate": 238.4,
+  "anchor": 239.8,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9902993",
+  "estimate": 239.8,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 222.91099548339844,
+  "price": 224.5,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:ESCT.L"
  },
  "discount": {
-  "estimate": -0.064971,
-  "z": 1.0021,
+  "estimate": -0.063803,
+  "z": 1.0421,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.0702,
-  "discount_only": -0.0104,
+  "central": 0.0693,
+  "discount_only": -0.0112,
   "g_used": 0.0601,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:22+00:00"
+ "updated_at": "2026-12-01T21:57:05+00:00"
 }

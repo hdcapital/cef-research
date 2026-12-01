@@ -6,18 +6,18 @@
  "sector": "UK Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 223.68,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900192",
-  "estimate": 223.68,
+  "anchor": 224.44,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9902839",
+  "estimate": 224.44,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 226.17999267578125,
+  "price": 227.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:OIT.L"
  },
  "discount": {
-  "estimate": 0.011177,
-  "z": 0.6768,
+  "estimate": 0.011406,
+  "z": 0.6874,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.0269,
-  "discount_only": -0.0042,
+  "central": 0.0303,
+  "discount_only": -0.0009,
   "g_used": 0.0312,
   "g_source": "panel_tr_cagr"
  },
@@ -50,13 +50,23 @@
  "realisations": null,
  "events_90d": [
   {
+   "date": "2026-12-01",
+   "class": "issuance",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Issue of Equity",
+   "url": "https://www.investegate.co.uk/announcement/rns/odyssean-investment-trust--oit/issue-of-equity/9903382",
+   "alerted_at": null,
+   "terms": null
+  },
+  {
    "date": "2026-11-27",
    "class": "substantial_holder",
    "weight": 2,
    "direction": "positive",
    "headline": "Holding(s) in Company - Replacement",
    "url": "https://www.investegate.co.uk/announcement/rns/odyssean-investment-trust--oit/holding-s-in-company-replacement/9898260",
-   "alerted_at": null,
+   "alerted_at": "2026-12-01T11:59:09+00:00",
    "terms": null
   },
   {
@@ -370,5 +380,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:05+00:00"
 }

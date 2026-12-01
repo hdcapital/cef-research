@@ -12,43 +12,53 @@
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 0.44,
-  "anchor_date": "2026-11-26",
-  "anchor_source": "investegate:9897896",
-  "estimate": 0.44,
+  "anchor": 282.68,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9902805",
+  "estimate": 282.68,
   "basis": 0.0,
-  "staleness_days": 3.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": false,
-  "quality_reason": "nav_jump_100%_vs_prior"
+  "quality_ok": true,
+  "quality_reason": ""
  },
  "price": {
-  "price": 290.260009765625,
+  "price": 288.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:BRAI.L"
  },
  "discount": {
-  "estimate": 658.68184,
-  "z": 15592.367,
+  "estimate": 0.01882,
+  "z": 1.8525,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.059443,
   "sigma_36m": 0.042248,
-  "alert_eligible": false
+  "alert_eligible": true
  },
  "forward_irr": {
   "central": -0.4623,
-  "discount_only": -0.7301,
+  "discount_only": -0.7303,
   "g_used": 0.1105,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-12-01",
+   "class": "issuance",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Issue of Equity",
+   "url": "https://www.investegate.co.uk/announcement/prn/blackrock-american-income-trust-plc--brai/issue-of-equity/9903616",
+   "alerted_at": null,
+   "terms": null
+  },
   {
    "date": "2026-11-30",
    "class": "issuance",
@@ -450,5 +460,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

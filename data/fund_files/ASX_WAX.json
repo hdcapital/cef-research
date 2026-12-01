@@ -15,7 +15,7 @@
   "anchor": 0.7716,
   "anchor_date": "2026-09-30",
   "anchor_source": "aggregator_panel:2026-09",
-  "estimate": 0.746957,
+  "estimate": 0.752452,
   "basis": 1.0,
   "staleness_days": 44.0,
   "staleness_limit_days": 135.0,
@@ -31,8 +31,8 @@
   "source": "yahoo:WAX.AX"
  },
  "discount": {
-  "estimate": -0.03609,
-  "z": -1.1407,
+  "estimate": -0.043128,
+  "z": -1.1899,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.2832,
-  "discount_only": 0.0402,
+  "central": 0.2863,
+  "discount_only": 0.043,
   "g_used": 0.15,
   "g_source": "panel_tr_cagr"
  },
@@ -80,5 +80,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-12-01T10:27:20+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

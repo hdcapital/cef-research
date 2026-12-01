@@ -32,9 +32,9 @@
     },
     {
       "security_id": "SEDOL:BDHXP96",
-      "z_adj": -45.1877,
-      "discount_est": -0.73784,
-      "staleness_days": 2.0
+      "z_adj": -45.1996,
+      "discount_est": -0.73803,
+      "staleness_days": 1.0
     },
     {
       "security_id": "SEDOL:BRC8992",
@@ -50,8 +50,8 @@
     },
     {
       "security_id": "ASX:GCI",
-      "z_adj": -39.881,
-      "discount_est": -0.927213,
+      "z_adj": -39.8796,
+      "discount_est": -0.92718,
       "staleness_days": 2.0
     },
     {
@@ -62,8 +62,8 @@
     },
     {
       "security_id": "SEDOL:B1G3N11",
-      "z_adj": -36.8115,
-      "discount_est": -0.90022,
+      "z_adj": -36.8254,
+      "discount_est": -0.900522,
       "staleness_days": 2.0
     },
     {
@@ -86,7 +86,7 @@
     "uk_identity_blocked": 337,
     "uk_nav_targets": 306,
     "uk_registry_only_targets": 111,
-    "uk_tier0_carried": 2,
+    "uk_tier0_carried": 3,
     "uk_aux_z_history_funds": 255,
     "uk_fx_pairs": [
       "CAD",
@@ -121,17 +121,17 @@
     }
   },
   "events": {
-    "events_total": 1049,
-    "events_30d": 236,
-    "funds_30d": 91,
+    "events_total": 1055,
+    "events_30d": 242,
+    "funds_30d": 92,
     "by_direction_30d": {
-      "neutral": 190,
+      "neutral": 196,
       "positive": 44,
       "negative": 2
     },
     "by_class_30d": {
-      "issuance": 125,
-      "holdings_notification": 61,
+      "issuance": 129,
+      "holdings_notification": 63,
       "realisation": 20,
       "substantial_holder": 7,
       "tender_offer": 6,
@@ -143,11 +143,11 @@
       "scheme_merger_rollover": 1,
       "legal_sanctions": 1
     },
-    "unalerted": 905,
-    "holdings_with_terms": 61,
+    "unalerted": 909,
+    "holdings_with_terms": 63,
     "tr1": {
-      "candidates": 0,
-      "fetched": 0,
+      "candidates": 2,
+      "fetched": 2,
       "parsed": 0,
       "failed": 0
     },
@@ -174,12 +174,12 @@
   },
   "carried_forward_rows": 0,
   "nav_quarantine": {
-    "rows": 470,
+    "rows": 468,
     "by_reason": {
       "stale_panel_price_only": 218,
       "nav_not_positive": 180,
       "no_price": 39,
-      "nav_jump_N_vs_prior": 14,
+      "nav_jump_N_vs_prior": 12,
       "unit_suspect_scale": 10,
       "nav_unit_mismatch_N_vs_prior": 6,
       "nav_jump_N_vs_own": 3

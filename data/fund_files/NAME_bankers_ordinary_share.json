@@ -6,18 +6,18 @@
  "sector": "Global",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 154.7,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900357",
-  "estimate": 154.7,
+  "anchor": 157.7,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9902994",
+  "estimate": 157.7,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 146.60000610351562,
+  "price": 147.8000030517578,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:BNKR.L"
  },
  "discount": {
-  "estimate": -0.052359,
-  "z": 2.5536,
+  "estimate": -0.062777,
+  "z": 2.0055,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.084,
-  "discount_only": -0.0068,
+  "central": 0.0829,
+  "discount_only": -0.0078,
   "g_used": 0.0778,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

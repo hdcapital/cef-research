@@ -6,18 +6,18 @@
  "sector": "Flexible Investment",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_1d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-30",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 317.51,
-  "anchor_date": "2026-11-30",
-  "anchor_source": "investegate:9900203",
-  "estimate": 317.51,
+  "anchor": 322.01,
+  "anchor_date": "2026-12-01",
+  "anchor_source": "investegate:9902973",
+  "estimate": 322.01,
   "basis": 0.0,
-  "staleness_days": 1.0,
+  "staleness_days": 0.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,20 +25,20 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 318.0,
+  "price": 315.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:CMPG.L"
  },
  "discount": {
-  "estimate": 0.001543,
-  "z": 1.1717,
-  "z_status": "computed",
+  "estimate": -0.02177,
+  "z": -0.0162,
+  "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.021452,
   "sigma_36m": 0.019626,
-  "alert_eligible": true
+  "alert_eligible": false
  },
  "forward_irr": {
   "central": null,
@@ -110,5 +110,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

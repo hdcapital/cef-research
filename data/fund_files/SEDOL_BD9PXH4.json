@@ -21,28 +21,28 @@
   "staleness_limit_days": 200.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": true,
-  "quality_reason": ""
+  "quality_ok": false,
+  "quality_reason": "nav_jump_2150%_vs_own"
  },
  "price": {
-  "price": 10.699999809265137,
+  "price": 10.880000114440918,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:ASLI.L"
  },
  "discount": {
-  "estimate": -0.524444,
-  "z": null,
-  "z_status": "no_discount_history",
-  "z_source": null,
-  "z_window_months": 0,
-  "mu_36m": null,
-  "sigma_36m": null,
+  "estimate": -0.516444,
+  "z": -0.2007,
+  "z_status": "within_error_band",
+  "z_source": "own_daily_panel",
+  "z_window_months": 36,
+  "mu_36m": -0.481847,
+  "sigma_36m": 0.172356,
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.1293,
-  "discount_only": 0.0704,
+  "central": 0.1314,
+  "discount_only": 0.0724,
   "g_used": 0.055,
   "g_source": "market_median"
  },
@@ -62,5 +62,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:22+00:00"
+ "updated_at": "2026-12-01T21:57:05+00:00"
 }

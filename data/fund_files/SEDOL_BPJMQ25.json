@@ -6,18 +6,18 @@
  "sector": "UK Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": null
  },
  "nav": {
-  "anchor": 103.65,
-  "anchor_date": "2026-11-25",
-  "anchor_source": "own_nav_history:2026-11-25",
-  "estimate": 103.65,
+  "anchor": 106.16,
+  "anchor_date": "2026-11-27",
+  "anchor_source": "own_nav_history:2026-11-27",
+  "estimate": 106.16,
   "basis": 3.0,
-  "staleness_days": 4.0,
+  "staleness_days": 2.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 90.20999908447266,
+  "price": 93.5,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:AGVI.L"
  },
  "discount": {
-  "estimate": -0.129667,
-  "z": -0.0142,
+  "estimate": -0.119254,
+  "z": 0.2615,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 26,
@@ -41,13 +41,13 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0787,
-  "discount_only": -0.0068,
+  "central": 0.0848,
+  "discount_only": -0.0007,
   "g_used": 0.0427,
   "g_source": "own_nav_history"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

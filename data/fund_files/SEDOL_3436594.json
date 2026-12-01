@@ -6,48 +6,48 @@
  "sector": "Flexible Investment",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 3.73,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900420",
-  "estimate": 3.73,
+  "anchor": 402.45,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9903024",
+  "estimate": 402.45,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": false,
-  "quality_reason": "nav_unit_mismatch_0x_vs_prior"
+  "quality_ok": true,
+  "quality_reason": ""
  },
  "price": {
-  "price": 396.6199951171875,
+  "price": 395.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:MIGO.L"
  },
  "discount": {
-  "estimate": 105.332438,
-  "z": 8284.6433,
+  "estimate": -0.018512,
+  "z": 1.3212,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.035315,
   "sigma_36m": 0.012718,
-  "alert_eligible": false
+  "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.3545,
-  "discount_only": -0.6085,
+  "central": -0.3546,
+  "discount_only": -0.609,
   "g_used": 0.0516,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

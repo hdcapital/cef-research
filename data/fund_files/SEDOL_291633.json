@@ -6,18 +6,18 @@
  "sector": "Global Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 268.83,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900320",
-  "estimate": 268.83,
+  "anchor": 275.97,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9903036",
+  "estimate": 275.97,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 240.5,
+  "price": 239.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:EWI.L"
  },
  "discount": {
-  "estimate": -0.105383,
-  "z": -0.6884,
+  "estimate": -0.133964,
+  "z": -1.2509,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.0679,
-  "discount_only": 0.0084,
+  "central": 0.0652,
+  "discount_only": 0.0054,
   "g_used": -0.0258,
   "g_source": "panel_tr_cagr"
  },
@@ -105,5 +105,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

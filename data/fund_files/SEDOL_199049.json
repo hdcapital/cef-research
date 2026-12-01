@@ -6,18 +6,18 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_8d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-23",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 573.2,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900360",
-  "estimate": 573.2,
+  "anchor": 571.6,
+  "anchor_date": "2026-12-01",
+  "anchor_source": "investegate:9902995",
+  "estimate": 571.6,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 0.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 595.0,
+  "price": 594.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:CTY.L"
  },
  "discount": {
-  "estimate": 0.038032,
-  "z": 2.1769,
+  "estimate": 0.039188,
+  "z": 2.2461,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,14 +41,24 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1417,
-  "discount_only": -0.0039,
+  "central": 0.1402,
+  "discount_only": -0.0052,
   "g_used": 0.1118,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-12-01",
+   "class": "issuance",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Issue of Equity",
+   "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-inv-trust--cty/issue-of-equity/9903584",
+   "alerted_at": null,
+   "terms": null
+  },
   {
    "date": "2026-11-27",
    "class": "issuance",
@@ -200,5 +210,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

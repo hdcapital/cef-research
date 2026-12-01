@@ -9,7 +9,7 @@
   "reason": "nav_31d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-10-31",
-  "last_announcement": "2026-11-25"
+  "last_announcement": "2026-12-01"
  },
  "nav": {
   "anchor": 111.09,
@@ -32,23 +32,42 @@
  },
  "discount": {
   "estimate": -0.095328,
-  "z": -1.3412,
+  "z": -1.3301,
   "z_status": "computed_growing_21m",
   "z_source": "own_daily_panel",
   "z_window_months": 21,
-  "mu_36m": -0.022682,
-  "sigma_36m": 0.054166,
+  "mu_36m": -0.022896,
+  "sigma_36m": 0.054457,
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0758,
-  "discount_only": 0.0186,
+  "central": 0.0768,
+  "discount_only": 0.0196,
   "g_used": 0.0561,
   "g_source": "own_nav_history"
  },
- "holder_churn": null,
+ "holder_churn": {
+  "filings": 3,
+  "sellers": 0,
+  "buyers": 0,
+  "largest_move": null,
+  "holder": null,
+  "direction": "churn"
+ },
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-12-01",
+   "class": "holdings_notification",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Holding(s) in Company",
+   "url": "https://www.investegate.co.uk/announcement/rns/achilles-investment-company-limited--aic/holding-s-in-company/9903290",
+   "alerted_at": null,
+   "terms": {
+    "unparsed": true
+   }
+  },
   {
    "date": "2026-11-25",
    "class": "holdings_notification",
@@ -98,5 +117,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

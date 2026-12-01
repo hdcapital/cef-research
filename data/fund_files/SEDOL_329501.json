@@ -6,18 +6,18 @@
  "sector": "Europe",
  "liveness": {
   "status": "live",
-  "reason": "nav_5d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-26",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 136.12,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900684",
-  "estimate": 136.12,
+  "anchor": 130.88,
+  "anchor_date": "2026-12-01",
+  "anchor_source": "investegate:9903042",
+  "estimate": 130.88,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 0.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 123.0,
+  "price": 123.5,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:BGEU.L"
  },
  "discount": {
-  "estimate": -0.096386,
-  "z": 0.4564,
+  "estimate": -0.056388,
+  "z": 1.612,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,14 +41,26 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.3176,
-  "discount_only": -0.0089,
+  "central": 0.3183,
+  "discount_only": -0.0081,
   "g_used": -0.0275,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-12-01",
+   "class": "holdings_notification",
+   "weight": 0,
+   "direction": "neutral",
+   "headline": "Holding(s) in Company",
+   "url": "https://www.investegate.co.uk/announcement/rns/baillie-gifford-european-growth-trust--bgeu/holding-s-in-company/9903539",
+   "alerted_at": null,
+   "terms": {
+    "unparsed": true
+   }
+  },
   {
    "date": "2026-10-27",
    "class": "holdings_notification",
@@ -98,5 +110,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

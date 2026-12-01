@@ -6,9 +6,9 @@
  "sector": "UK All Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_5d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-26",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 471.9119873046875,
+  "price": 471.5,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:FSV.L"
  },
  "discount": {
-  "estimate": -0.007024,
-  "z": 1.1575,
+  "estimate": -0.007891,
+  "z": 1.1338,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1043,
-  "discount_only": -0.0086,
+  "central": 0.1024,
+  "discount_only": -0.0104,
   "g_used": 0.0832,
   "g_source": "own_nav_history"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

@@ -6,18 +6,18 @@
  "sector": "UK All Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 292.99,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900382",
-  "estimate": 292.99,
+  "anchor": 286.82,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9903003",
+  "estimate": 286.82,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -31,14 +31,14 @@
   "source": "yahoo:ARR.L"
  },
  "discount": {
-  "estimate": -0.119424,
-  "z": -1.4718,
-  "z_status": "computed",
+  "estimate": -0.100481,
+  "z": -0.0818,
+  "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.099366,
   "sigma_36m": 0.013628,
-  "alert_eligible": true
+  "alert_eligible": false
  },
  "forward_irr": {
   "central": 0.0496,
@@ -62,5 +62,5 @@
    }
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

@@ -6,23 +6,23 @@
  "sector": "Asia Pacific Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 7.2,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9900353",
-  "estimate": 7.2,
+  "anchor": 233.8,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9902979",
+  "estimate": 233.8,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
-  "quality_ok": false,
-  "quality_reason": "nav_jump_97%_vs_prior"
+  "quality_ok": true,
+  "quality_reason": ""
  },
  "price": {
   "price": 247.5,
@@ -31,18 +31,18 @@
   "source": "yahoo:HFEL.L"
  },
  "discount": {
-  "estimate": 33.375,
-  "z": 1030.2385,
+  "estimate": 0.058597,
+  "z": 1.212,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": 0.019358,
   "sigma_36m": 0.032377,
-  "alert_eligible": false
+  "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.4575,
-  "discount_only": -0.5038,
+  "central": -0.4584,
+  "discount_only": -0.5046,
   "g_used": 0.0932,
   "g_source": "panel_tr_cagr"
  },
@@ -350,5 +350,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-12-01T10:27:21+00:00"
+ "updated_at": "2026-12-01T21:57:04+00:00"
 }

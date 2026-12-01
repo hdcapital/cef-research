@@ -6,18 +6,18 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_6d_old",
+  "reason": "nav_4d_old",
   "source": "own_nav_announcement",
-  "last_nav": "2026-11-25",
+  "last_nav": "2026-11-27",
   "last_announcement": "2026-11-13"
  },
  "nav": {
-  "anchor": 388.41,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9897768",
-  "estimate": 388.41,
+  "anchor": 391.26,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9902648",
+  "estimate": 391.26,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 368.8500061035156,
+  "price": 370.0,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:SCF.L"
  },
  "discount": {
-  "estimate": -0.050359,
-  "z": 1.4376,
+  "estimate": -0.054337,
+  "z": 1.2773,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1206,
-  "discount_only": -0.0012,
+  "central": 0.1195,
+  "discount_only": -0.0022,
   "g_used": 0.0906,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-12-01T10:27:22+00:00"
+ "updated_at": "2026-12-01T21:57:05+00:00"
 }

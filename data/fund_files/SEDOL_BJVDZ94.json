@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 82.18000030517578,
+  "price": 82.69999694824219,
   "ccy": "GBp",
   "date": "2026-12-01",
   "source": "yahoo:SMIF.L"
  },
  "discount": {
-  "estimate": 0.017961,
-  "z": 0.1097,
+  "estimate": 0.024402,
+  "z": 0.6184,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.0377,
-  "discount_only": 0.0004,
+  "central": 0.0373,
+  "discount_only": -0.0001,
   "g_used": 0.0374,
   "g_source": "own_nav_history"
  },
@@ -100,5 +100,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-12-01T10:27:22+00:00"
+ "updated_at": "2026-12-01T21:57:05+00:00"
 }
