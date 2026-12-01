@@ -6,10 +6,10 @@
  "sector": "Debt - Structured Finance",
  "liveness": {
   "status": "live",
-  "reason": "nav_35d_old",
+  "reason": "nav_36d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-10-26",
-  "last_announcement": "2026-11-27"
+  "last_announcement": "2026-11-30"
  },
  "nav": {
   "anchor": 103.74,
@@ -17,7 +17,7 @@
   "anchor_source": "own_nav_history:2026-10-26",
   "estimate": 103.74,
   "basis": 3.0,
-  "staleness_days": 25.0,
+  "staleness_days": 26.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 106.19999694824219,
+  "price": 106.0,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:TFIF.L"
  },
  "discount": {
-  "estimate": 0.023713,
-  "z": 1.0279,
+  "estimate": 0.021785,
+  "z": 0.9656,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -140,5 +140,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-11-30T22:01:35+00:00"
+ "updated_at": "2026-12-01T10:27:22+00:00"
 }

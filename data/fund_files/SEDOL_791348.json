@@ -6,7 +6,7 @@
  "sector": "UK All Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_5d_old",
+  "reason": "nav_6d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9897866",
   "estimate": 245.66,
   "basis": 0.0,
-  "staleness_days": 2.0,
+  "staleness_days": 3.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 223.0,
+  "price": 226.0,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:BGUK.L"
  },
  "discount": {
-  "estimate": -0.092241,
-  "z": 1.0127,
+  "estimate": -0.080029,
+  "z": 1.5258,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -134,5 +134,5 @@
    }
   }
  ],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

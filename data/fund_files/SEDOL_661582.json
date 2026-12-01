@@ -6,7 +6,7 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_4d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-26",
   "last_announcement": null
@@ -15,9 +15,9 @@
   "anchor": 149.67,
   "anchor_date": "2026-11-26",
   "anchor_source": "own_nav_history:2026-11-26",
-  "estimate": 152.336331,
+  "estimate": 152.337943,
   "basis": 1.0,
-  "staleness_days": 2.0,
+  "staleness_days": 3.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 140.5,
+  "price": 140.48500061035156,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:SDV.L"
  },
  "discount": {
-  "estimate": -0.077699,
-  "z": -1.2334,
+  "estimate": -0.077807,
+  "z": -1.2356,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.16,
-  "discount_only": 0.0146,
+  "central": 0.1583,
+  "discount_only": 0.013,
   "g_used": 0.0866,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

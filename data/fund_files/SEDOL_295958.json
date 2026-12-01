@@ -6,7 +6,7 @@
  "sector": "UK Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_5d_old",
+  "reason": "nav_6d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
   "last_announcement": "2026-11-13"
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9899995",
   "estimate": 543.53,
   "basis": 0.0,
-  "staleness_days": 1.0,
+  "staleness_days": 2.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -41,14 +41,27 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.0237,
-  "discount_only": -0.0143,
+  "central": -0.0183,
+  "discount_only": -0.0086,
   "g_used": -0.0372,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [
+  {
+   "date": "2026-12-01",
+   "class": "suspension",
+   "weight": -4,
+   "direction": "negative",
+   "headline": "Suspension - Aberdeen UK Smaller Cos. Grwth Trst",
+   "url": "https://www.investegate.co.uk/announcement/rns/abrdn-uk-smaller-companies-growth-trust--ausc/suspension-aberdeen-uk-smaller-cos-grwth-trst/9901997",
+   "alerted_at": null,
+   "terms": {
+    "llm": "error",
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha"
+   }
+  },
   {
    "date": "2026-09-18",
    "class": "scheme_merger_rollover",
@@ -76,5 +89,5 @@
    }
   }
  ],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

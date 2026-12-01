@@ -6,7 +6,7 @@
  "sector": "Global Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_4d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-26",
   "last_announcement": "2026-11-13"
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9900326",
   "estimate": 604.49,
   "basis": 0.0,
-  "staleness_days": 0.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 561.0,
+  "price": 558.4010009765625,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:SAIN.L"
  },
  "discount": {
-  "estimate": -0.071945,
-  "z": 0.4936,
+  "estimate": -0.076244,
+  "z": 0.3045,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1083,
-  "discount_only": 0.0021,
+  "central": 0.1077,
+  "discount_only": 0.0016,
   "g_used": 0.076,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:34+00:00"
+ "updated_at": "2026-12-01T10:27:22+00:00"
 }

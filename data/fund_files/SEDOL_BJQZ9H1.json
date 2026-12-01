@@ -6,16 +6,16 @@
  "sector": "Country Specialist",
  "liveness": {
   "status": "live",
-  "reason": "nav_10d_old",
+  "reason": "nav_11d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-20",
-  "last_announcement": "2026-11-27"
+  "last_announcement": "2026-11-30"
  },
  "nav": {
-  "anchor": 354.4,
-  "anchor_date": "2026-11-30",
-  "anchor_source": "investegate:9899624",
-  "estimate": 354.4,
+  "anchor": 357.4,
+  "anchor_date": "2026-12-01",
+  "anchor_source": "investegate:9902299",
+  "estimate": 357.4,
   "basis": 0.0,
   "staleness_days": 0.0,
   "staleness_limit_days": 45.0,
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 313.0,
+  "price": 317.5,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:VNH.L"
  },
  "discount": {
-  "estimate": -0.116817,
-  "z": -1.6647,
+  "estimate": -0.11164,
+  "z": -1.4981,
   "z_status": "computed",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.0205,
-  "discount_only": 0.0082,
+  "central": -0.0245,
+  "discount_only": 0.0041,
   "g_used": -0.0285,
   "g_source": "own_nav_history"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:35+00:00"
+ "updated_at": "2026-12-01T10:27:22+00:00"
 }

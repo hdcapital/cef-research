@@ -6,7 +6,7 @@
  "sector": "Debt - Loans & Bonds",
  "liveness": {
   "status": "live_stale_nav",
-  "reason": "periodic_report_245d_old_no_recent_nav",
+  "reason": "periodic_report_246d_old_no_recent_nav",
   "source": "own_periodic_report",
   "last_nav": "2026-06-16",
   "last_announcement": "2026-11-11"
@@ -15,9 +15,9 @@
   "anchor": 89.96,
   "anchor_date": "2026-07-31",
   "anchor_source": "aggregator_panel:2026-07",
-  "estimate": 88.039231,
+  "estimate": 87.870616,
   "basis": 1.0,
-  "staleness_days": 86.0,
+  "staleness_days": 87.0,
   "staleness_limit_days": 94.5,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 90.4000015258789,
+  "price": 90.2300033569336,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:MGCI.L"
  },
  "discount": {
-  "estimate": 0.026815,
-  "z": 0.0605,
+  "estimate": 0.026851,
+  "z": 0.0607,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.2494,
-  "discount_only": -0.0115,
+  "central": 0.2506,
+  "discount_only": -0.0101,
   "g_used": -0.0023,
   "g_source": "own_nav_history"
  },
@@ -170,5 +170,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-11-30T22:01:34+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

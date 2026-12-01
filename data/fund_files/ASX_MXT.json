@@ -6,7 +6,7 @@
  "sector": "Fixed Income - Australian Dollar",
  "liveness": {
   "status": "live",
-  "reason": "nav_17d_old",
+  "reason": "nav_18d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-13",
   "last_announcement": "2026-11-16"
@@ -15,9 +15,9 @@
   "anchor": 1.9613,
   "anchor_date": "2026-09-30",
   "anchor_source": "aggregator_panel:2026-09",
-  "estimate": 1.961071,
+  "estimate": 1.966932,
   "basis": 1.0,
-  "staleness_days": 43.0,
+  "staleness_days": 44.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "AUD",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 1.6299999952316284,
+  "price": 1.4800000190734863,
   "ccy": "AUD",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:MXT.AX"
  },
  "discount": {
-  "estimate": -0.168821,
-  "z": -4.2358,
+  "estimate": -0.247559,
+  "z": -6.1596,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.2541,
-  "discount_only": 0.0422,
+  "central": 0.25,
+  "discount_only": 0.0385,
   "g_used": 0.1343,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:20+00:00"
 }

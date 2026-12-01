@@ -6,7 +6,7 @@
  "sector": "UK Equity Income",
  "liveness": {
   "status": "live",
-  "reason": "nav_4d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-26",
   "last_announcement": "2026-11-13"
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9900205",
   "estimate": 116.07,
   "basis": 0.0,
-  "staleness_days": 0.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,24 +25,24 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 111.0,
+  "price": 110.26000213623047,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:CHI.L"
  },
  "discount": {
-  "estimate": -0.043681,
-  "z": -0.1097,
-  "z_status": "within_error_band",
+  "estimate": -0.050056,
+  "z": -0.2589,
+  "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
   "mu_36m": -0.038992,
   "sigma_36m": 0.042735,
-  "alert_eligible": false
+  "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1228,
-  "discount_only": -0.0017,
+  "central": 0.1223,
+  "discount_only": -0.0022,
   "g_used": 0.0908,
   "g_source": "panel_tr_cagr"
  },
@@ -62,5 +62,5 @@
    }
   }
  ],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

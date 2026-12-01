@@ -6,10 +6,10 @@
  "sector": "North America",
  "liveness": {
   "status": "live",
-  "reason": "nav_31d_old",
+  "reason": "nav_32d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-10-30",
-  "last_announcement": "2026-11-27"
+  "last_announcement": "2026-11-30"
  },
  "nav": {
   "anchor": 4653.350387984044,
@@ -17,7 +17,7 @@
   "anchor_source": "own_nav_history:2026-10-30",
   "estimate": 4653.350388,
   "basis": 3.0,
-  "staleness_days": 21.0,
+  "staleness_days": 22.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,13 +25,13 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 2570.0,
+  "price": 2550.39990234375,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:CGI.L"
  },
  "discount": {
-  "estimate": -0.44771,
+  "estimate": -0.451922,
   "z": null,
   "z_status": "history_unit_mismatch",
   "z_source": null,
@@ -41,13 +41,13 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": 0.1733,
-  "discount_only": 0.0203,
+  "central": 0.1742,
+  "discount_only": 0.0211,
   "g_used": 0.15,
   "g_source": "own_nav_history"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

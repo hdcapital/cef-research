@@ -6,16 +6,16 @@
  "sector": "Country Specialist",
  "liveness": {
   "status": "live",
-  "reason": "nav_5d_old",
+  "reason": "nav_6d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-25",
-  "last_announcement": "2026-11-27"
+  "last_announcement": "2026-11-30"
  },
  "nav": {
-  "anchor": 505.99999999999994,
-  "anchor_date": "2026-11-27",
-  "anchor_source": "investegate:9899710",
-  "estimate": 506.0,
+  "anchor": 509.0,
+  "anchor_date": "2026-11-30",
+  "anchor_source": "investegate:9902385",
+  "estimate": 509.0,
   "basis": 0.0,
   "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
@@ -27,12 +27,12 @@
  "price": {
   "price": 412.5,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:VOF.L"
  },
  "discount": {
-  "estimate": -0.184783,
-  "z": 1.0014,
+  "estimate": -0.189587,
+  "z": 0.7956,
   "z_status": "computed",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.0348,
-  "discount_only": -0.0061,
+  "central": -0.032,
+  "discount_only": -0.0031,
   "g_used": -0.0289,
   "g_source": "own_nav_history"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:35+00:00"
+ "updated_at": "2026-12-01T10:27:22+00:00"
 }

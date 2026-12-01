@@ -6,7 +6,7 @@
  "sector": "UK All Companies",
  "liveness": {
   "status": "delist_candidate",
-  "reason": "aggregator_delisted_and_own_filings_silent_636d",
+  "reason": "aggregator_delisted_and_own_filings_silent_637d",
   "source": "corroborated_delisting",
   "last_nav": "2025-03-04",
   "last_announcement": "2025-03-04"
@@ -15,9 +15,9 @@
   "anchor": 229.5,
   "anchor_date": "2025-03-03",
   "anchor_source": "own_nav_history:2025-03-03",
-  "estimate": 218.805461,
+  "estimate": 218.974831,
   "basis": 1.0,
-  "staleness_days": 455.0,
+  "staleness_days": 456.0,
   "staleness_limit_days": 45.0,
   "current": false,
   "unit": "GBX",
@@ -31,8 +31,8 @@
   "source": "aggregator_panel"
  },
  "discount": {
-  "estimate": 0.037451,
-  "z": 3.7574,
+  "estimate": 0.036649,
+  "z": 3.7389,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": -0.0476,
-  "discount_only": -0.0364,
+  "central": -0.0475,
+  "discount_only": -0.0363,
   "g_used": -0.05,
   "g_source": "own_nav_history"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:34+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

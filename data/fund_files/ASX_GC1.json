@@ -6,7 +6,7 @@
  "sector": "Equity - Australia Small/Mid Cap",
  "liveness": {
   "status": "live",
-  "reason": "nav_17d_old",
+  "reason": "nav_18d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-13",
   "last_announcement": "2026-11-13"
@@ -17,7 +17,7 @@
   "anchor_source": "asx_ann:03165694",
   "estimate": 0.617,
   "basis": 0.0,
-  "staleness_days": 12.0,
+  "staleness_days": 13.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "AUD",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 0.4000000059604645,
+  "price": 0.3799999952316284,
   "ccy": "AUD",
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "source": "yahoo:GC1.AX"
  },
  "discount": {
-  "estimate": -0.351702,
-  "z": -0.1158,
+  "estimate": -0.384117,
+  "z": -0.1989,
   "z_status": "within_error_band",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -60,5 +60,5 @@
    "terms": null
   }
  ],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:20+00:00"
 }

@@ -6,7 +6,7 @@
  "sector": "Global Smaller Companies",
  "liveness": {
   "status": "live",
-  "reason": "nav_4d_old",
+  "reason": "nav_5d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-26",
   "last_announcement": "2026-11-13"
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9900204",
   "estimate": 197.25,
   "basis": 0.0,
-  "staleness_days": 0.0,
+  "staleness_days": 1.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 188.39999389648438,
+  "price": 189.1999969482422,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:GSCT.L"
  },
  "discount": {
-  "estimate": -0.044867,
-  "z": 1.7845,
+  "estimate": -0.040811,
+  "z": 1.9178,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.0001,
-  "discount_only": -0.0129,
+  "central": -0.001,
+  "discount_only": -0.014,
   "g_used": -0.0058,
   "g_source": "own_nav_history"
  },
@@ -63,5 +63,5 @@
    }
   }
  ],
- "updated_at": "2026-11-30T22:01:35+00:00"
+ "updated_at": "2026-12-01T10:27:22+00:00"
 }

@@ -6,10 +6,10 @@
  "sector": "Private Equity",
  "liveness": {
   "status": "live",
-  "reason": "nav_30d_old",
+  "reason": "nav_31d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-10-31",
-  "last_announcement": "2026-11-26"
+  "last_announcement": "2026-11-30"
  },
  "nav": {
   "anchor": 4493.0,
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9892161",
   "estimate": 4493.0,
   "basis": 0.0,
-  "staleness_days": 20.0,
+  "staleness_days": 21.0,
   "staleness_limit_days": 93.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 3415.0,
+  "price": 3381.181884765625,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:HVPE.L"
  },
  "discount": {
-  "estimate": -0.239929,
-  "z": 1.5147,
+  "estimate": -0.247456,
+  "z": 1.4027,
   "z_status": "computed",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": -0.0075,
-  "discount_only": -0.0412,
+  "central": -0.009,
+  "discount_only": -0.0426,
   "g_used": 0.0351,
   "g_source": "own_nav_history"
  },
@@ -166,5 +166,5 @@
    }
   }
  ],
- "updated_at": "2026-11-30T22:01:34+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

@@ -6,7 +6,7 @@
  "sector": "Equity - Global",
  "liveness": {
   "status": "live",
-  "reason": "nav_14d_old",
+  "reason": "nav_15d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-16",
   "last_announcement": "2026-11-16"
@@ -15,9 +15,9 @@
   "anchor": 4.386,
   "anchor_date": "2026-11-27",
   "anchor_source": "own_nav_history:2026-11-27",
-  "estimate": 4.413718,
+  "estimate": 4.430827,
   "basis": 1.0,
-  "staleness_days": 1.0,
+  "staleness_days": 2.0,
   "staleness_limit_days": 45.0,
   "current": true,
   "unit": "AUD",
@@ -27,12 +27,12 @@
  "price": {
   "price": 5.199999809265137,
   "ccy": "AUD",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:MFF.AX"
  },
  "discount": {
-  "estimate": 0.178145,
-  "z": 3.7872,
+  "estimate": 0.173596,
+  "z": 3.7221,
   "z_status": "computed",
   "z_source": "aggregator_panel",
   "z_window_months": 36,
@@ -41,13 +41,13 @@
   "alert_eligible": true
  },
  "forward_irr": {
-  "central": 0.1155,
-  "discount_only": -0.0594,
+  "central": 0.1151,
+  "discount_only": -0.0597,
   "g_used": 0.15,
   "g_source": "panel_tr_cagr"
  },
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:20+00:00"
 }

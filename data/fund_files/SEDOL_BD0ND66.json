@@ -6,7 +6,7 @@
  "sector": "Property - Debt",
  "liveness": {
   "status": "live",
-  "reason": "nav_91d_old",
+  "reason": "nav_92d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-08-31",
   "last_announcement": "2026-08-28"
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9884647",
   "estimate": 72.94,
   "basis": 0.0,
-  "staleness_days": 65.0,
+  "staleness_days": 66.0,
   "staleness_limit_days": 200.0,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 73.0,
+  "price": 72.0,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:DVNO.L"
  },
  "discount": {
-  "estimate": 0.000823,
-  "z": 0.7224,
+  "estimate": -0.012887,
+  "z": 0.3336,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -49,5 +49,5 @@
  "holder_churn": null,
  "realisations": null,
  "events_90d": [],
- "updated_at": "2026-11-30T22:01:33+00:00"
+ "updated_at": "2026-12-01T10:27:21+00:00"
 }

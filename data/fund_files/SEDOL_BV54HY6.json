@@ -6,10 +6,10 @@
  "sector": "Infrastructure",
  "liveness": {
   "status": "live",
-  "reason": "nav_14d_old",
+  "reason": "nav_15d_old",
   "source": "own_nav_announcement",
   "last_nav": "2026-11-16",
-  "last_announcement": "2026-11-27"
+  "last_announcement": "2026-11-30"
  },
  "nav": {
   "anchor": 90.8,
@@ -17,7 +17,7 @@
   "anchor_source": "investegate:9875768",
   "estimate": 90.8,
   "basis": 0.0,
-  "staleness_days": 10.0,
+  "staleness_days": 11.0,
   "staleness_limit_days": 91.5,
   "current": true,
   "unit": "GBX",
@@ -25,14 +25,14 @@
   "quality_reason": ""
  },
  "price": {
-  "price": 79.4000015258789,
+  "price": 79.875,
   "ccy": "GBp",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "yahoo:SEQI.L"
  },
  "discount": {
-  "estimate": -0.125551,
-  "z": 0.5139,
+  "estimate": -0.120319,
+  "z": 0.6784,
   "z_status": "within_error_band",
   "z_source": "own_daily_panel",
   "z_window_months": 36,
@@ -41,8 +41,8 @@
   "alert_eligible": false
  },
  "forward_irr": {
-  "central": -0.0199,
-  "discount_only": -0.0034,
+  "central": -0.0184,
+  "discount_only": -0.0019,
   "g_used": -0.0166,
   "g_source": "own_nav_history"
  },
@@ -65,5 +65,5 @@
    }
   }
  ],
- "updated_at": "2026-11-30T22:01:34+00:00"
+ "updated_at": "2026-12-01T10:27:22+00:00"
 }

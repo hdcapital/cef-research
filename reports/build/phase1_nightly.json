@@ -16,64 +16,64 @@
       "security_id": "SEDOL:721163",
       "z_adj": -72.5944,
       "discount_est": -0.976268,
-      "staleness_days": 3201.0
+      "staleness_days": 3202.0
     },
     {
       "security_id": "SEDOL:BL690L8",
       "z_adj": -62.5065,
       "discount_est": -0.989873,
-      "staleness_days": 155.0
+      "staleness_days": 156.0
     },
     {
       "security_id": "SEDOL:BYMJ7X4",
       "z_adj": -59.1482,
       "discount_est": -0.629934,
-      "staleness_days": 1316.0
+      "staleness_days": 1317.0
     },
     {
       "security_id": "SEDOL:BDHXP96",
       "z_adj": -45.1877,
       "discount_est": -0.73784,
-      "staleness_days": 1.0
+      "staleness_days": 2.0
     },
     {
       "security_id": "SEDOL:3115376",
       "z_adj": -41.498,
       "discount_est": -0.732486,
-      "staleness_days": 130.0
+      "staleness_days": 131.0
     },
     {
       "security_id": "SEDOL:BRC8992",
       "z_adj": -40.1794,
       "discount_est": -0.990114,
-      "staleness_days": 0.0
+      "staleness_days": 1.0
     },
     {
       "security_id": "ASX:GCI",
-      "z_adj": -39.8752,
-      "discount_est": -0.927077,
-      "staleness_days": 1.0
+      "z_adj": -39.8807,
+      "discount_est": -0.927205,
+      "staleness_days": 2.0
     },
     {
       "security_id": "SEDOL:BNGFHX1",
       "z_adj": -38.6836,
       "discount_est": -0.990581,
-      "staleness_days": 109.0
+      "staleness_days": 110.0
     },
     {
       "security_id": "SEDOL:B1G3N11",
-      "z_adj": -36.9349,
-      "discount_est": -0.902901,
-      "staleness_days": 3.0
+      "z_adj": -36.9361,
+      "discount_est": -0.902929,
+      "staleness_days": 4.0
     },
     {
       "security_id": "ASX:ALR",
-      "z_adj": -33.5403,
-      "discount_est": -0.97952,
-      "staleness_days": 2283.0
+      "z_adj": -33.4239,
+      "discount_est": -0.976369,
+      "staleness_days": 2284.0
     }
   ],
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "markets": {
     "au_identity_blocked": 0,
     "au": {
@@ -104,29 +104,30 @@
     }
   },
   "catalysts": {
-    "catalysts": 44,
-    "funds": 28,
+    "catalysts": 45,
+    "funds": 29,
     "by_class": {
       "realisation": 20,
       "substantial_holder": 7,
       "tender_offer": 6,
       "takeover_offer": 4,
       "discount_control": 2,
+      "liquidation_wind_down": 1,
       "scheme_merger_rollover": 1,
       "strategic_review": 1,
-      "liquidation_wind_down": 1,
       "legal_sanctions": 1,
+      "suspension": 1,
       "distribution_policy": 1
     }
   },
   "events": {
-    "events_total": 1048,
-    "events_30d": 235,
-    "funds_30d": 90,
+    "events_total": 1049,
+    "events_30d": 236,
+    "funds_30d": 91,
     "by_direction_30d": {
       "neutral": 190,
       "positive": 44,
-      "negative": 1
+      "negative": 2
     },
     "by_class_30d": {
       "issuance": 125,
@@ -134,25 +135,25 @@
       "realisation": 20,
       "substantial_holder": 7,
       "tender_offer": 6,
-      "portfolio_holding": 4,
       "takeover_offer": 4,
+      "portfolio_holding": 4,
       "strategic_review": 2,
       "discount_control": 2,
-      "scheme_merger_rollover": 1,
       "legal_sanctions": 1,
+      "scheme_merger_rollover": 1,
       "liquidation_wind_down": 1
     },
-    "unalerted": 904,
+    "unalerted": 905,
     "holdings_with_terms": 61,
     "tr1": {
-      "candidates": 6,
-      "fetched": 6,
+      "candidates": 0,
+      "fetched": 0,
       "parsed": 0,
       "failed": 0
     },
     "realisations": {
-      "candidates": 2,
-      "fetched": 2,
+      "candidates": 0,
+      "fetched": 0,
       "parsed": 0,
       "failed": 0
     },
@@ -184,9 +185,9 @@
       "nav_jump_N_vs_own": 2
     }
   },
-  "snapshot": "s3_uploaded:nta_live/2026-11-30.parquet",
+  "snapshot": "s3_uploaded:nta_live/2026-12-01.parquet",
   "live_history": {
-    "rows": 91512,
-    "days": 82
+    "rows": 92628,
+    "days": 83
   }
 }
